@@ -68,6 +68,12 @@ The CLI will prompt for four values:
 3. **Default region** — use `eu-west-1` or your nearest region
 4. **Default output format** — type `json`
 
+```bash
+export AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE
+export AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+export AWS_DEFAULT_REGION=eu-west-1
+```
+
 Test that credentials work:
 
 ```bash
@@ -119,6 +125,23 @@ Let students guess, then reveal the answer: `package.json`, `tsconfig.json`, `.e
 ```bash
 mkdir my-cdk-app
 cd my-cdk-app
+
+npm install -g yarn # projen defaults to yarn 
+
+Optional
+
+# Install nvm if you don't have it
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+
+#install the latest Node 22
+nvm install 22
+nvm use 22
+
+# Verify
+node --version   # should show v22.13.0 or higher
+
+
+
 npx projen new awscdk-app-ts --no-git
 ```
 
