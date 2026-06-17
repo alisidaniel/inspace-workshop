@@ -36,7 +36,7 @@
     "eslint-import-resolver-typescript": "^4.4.4",
     "eslint-plugin-import": "^2.32.0",
     "jest": "^30.3.0",
-    "jest-junit": "^16",
+    "jest-junit": "^17",
     "projen": "^0.99.21",
     "ts-jest": "^29.4.6",
     "ts-node": "^10.9.2",
